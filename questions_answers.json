@@ -1,0 +1,20 @@
+
+{
+  "images": [
+    {
+      "image": "cat.jpg",
+      "question": "What animal is shown in this image?",
+      "expected_answer": "The image shows a white cat."
+    },
+    {
+      "image": "flower.jpg",
+      "question": "What can you see in this image?",
+      "expected_answer": "The image shows flowers."
+    },
+    {
+      "image": "tree.jpg",
+      "question": "What is shown in this image?",
+      "expected_answer": "The image shows a tree."
+    }
+  ]
+}
